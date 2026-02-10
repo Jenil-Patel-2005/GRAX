@@ -1,0 +1,619 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body,
+html {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.header {
+  background: url("../img/first1.webp") no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+}
+
+.width-90{
+  width: 90%;
+}
+.m-w-1265{
+  max-width: 1265px;
+}
+.m-0-auto{
+  margin: 0 auto;
+}
+.h-100{
+  height: 100%;
+}
+.flex{
+  display: flex;
+}
+.f-direction-c{
+  flex-direction: column;
+}
+.j-between{
+  justify-content: space-between;
+}
+.pt-40{
+  padding-top: 40px;
+}
+.pb-100{
+  padding-bottom: 100px;
+}
+
+.ai-center{
+  align-items: center;
+}
+
+
+.fs-28{
+  font-size: 28px;
+}
+.fw-weight{
+  font-weight: bold;
+}
+.l-space-4{
+  letter-spacing: 4px;
+}
+.c-white{
+  color: white;
+}
+
+
+
+.l-style-n{
+  list-style: none;
+}
+.gap-30{
+  gap: 30px;
+}
+
+
+
+.text-d-n{
+  text-decoration: none;
+}
+.fw-500{
+  font-weight: 500;
+}
+.fs-18{
+  font-size: 18px;
+}
+.transition-0-3-c{
+  transition: color 0.3s ease;
+}
+
+
+a:hover{
+  color: #e63946;
+}
+.active{
+  color: #e63946;
+}
+
+
+.m-w-600{
+  max-width: 600px;
+}
+
+.fs-64{
+  font-size: 64px;
+}
+.fw-800{
+  font-weight: 800;
+}
+
+.mt-15{
+  margin-top: 15px;
+}
+.fs-20{
+  font-size: 20px;
+}
+.fs-italic{
+  font-style: italic;
+}
+.c-ccc{
+  color: #ccc;
+}
+
+
+.mt-120{
+  margin-top: 120px;
+}
+.p-40{
+  padding: 40px;
+}
+.bg-white{
+  background: white;
+}
+
+
+
+.about-img {
+  flex: 1;
+  background-image: url("../img/second.webp"); /* Replace with your local image or URL */
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  min-height: 500px;
+}
+
+.f-1{
+  flex: 1;
+}
+.p-0-40{
+  padding: 0 40px;
+}
+
+
+.fs-36{
+  font-size: 36px;
+}
+.mb-20{
+  margin-bottom: 20px;
+}
+.t-t-u{
+  text-transform: uppercase;
+}
+.l-space-5{
+  letter-spacing: 5px;
+}
+.c-black{
+  color: black;
+}
+
+
+.c-f26c6d{
+  color: #f26c6d;
+}
+
+
+.c-666{
+  color: #666;
+}
+.fs-17{
+  font-size: 17px;
+}
+
+
+
+.f-wrap{
+  flex-wrap: wrap;
+}
+.mb-30{
+  margin-bottom: 30px;
+}
+
+
+.c-111{
+  color: #111;
+}
+
+
+.d-i-block{
+  display: inline-block;
+}
+.p-14-30{
+  padding: 14px 30px;
+}
+.bg-c-f26c6d{
+  background-color: #f26c6d;
+}
+.c-fff{
+  color: #fff;
+}
+.b-radius-6{
+  border-radius: 6px;
+}
+.transition-0-3-bg{
+  transition: background 0.3s;
+}
+
+
+.btn:hover {
+  background-color: #d94c4d;
+  color: wheat;
+}
+
+.m-auto{
+  margin: auto;
+}
+.p-70-60{
+  padding: 70px 60px;
+}
+.bg-f9f9f9{
+  background: #f9f9f9;
+}
+
+
+.fs-32{
+  font-size: 32px;
+}
+.mb-40{
+  margin-bottom: 40px;
+}
+.t-a-left{
+  text-align: left;
+}
+
+
+.c-e74c3c{
+  color: #e74c3c;
+}
+
+
+.d-grid{
+  display: grid;
+}
+.grid-t-c{
+  grid-template-columns: repeat(3, 1fr);
+}
+.gap-40{
+  gap: 40px;
+}
+.m-w-1200{
+  max-width: 1200px;
+}
+
+
+.p-relative{
+  position: relative;
+}
+.o-hidden{
+  overflow: hidden;
+}
+.b-radius-10{
+  border-radius: 10px;
+}
+
+
+.width-100{
+  width: 100%;
+}
+.h-400p{
+  height: 400px;
+}
+.d-block{
+  display: block;
+}
+.transition-0-7{
+   transition: all 0.7s ease;
+}
+
+
+.gallery-item:hover img {
+  opacity: 0;
+  transform: scale(1.05);
+}
+
+.p-absolute{
+  position: absolute;
+}
+.b-20{
+  bottom: 20px;
+}
+.l-20{
+  left: 20px;
+}
+.o-0{
+  opacity: 0;
+}
+.transition-0-4-op{
+    transition: opacity 0.4s ease;
+}
+.c-000{
+  color: #000;
+}
+
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+.fs-14{
+  font-size: 14px;
+}
+.c-gray{
+  color: gray;
+}
+.mb-4{
+  margin-bottom: 4px;
+}
+
+
+.p-100-80{
+  padding: 100px 80px;
+}
+.bg-c-ffffff{
+  background-color: #ffffff;
+}
+
+.ai-start{
+  align-items: flex-start;
+}
+.gap-50{
+  gap: 50px;
+}
+
+
+
+.min-w-300{
+  min-width: 300px;
+}
+
+
+.fw-700{
+  font-weight: 700;
+}
+
+.c-777{
+  color: #777;
+}
+.fs-16{
+  font-size: 16px;
+}
+.line-h-1-8{
+  line-height: 1.8;
+}
+
+
+
+
+
+
+
+.fw-600{
+  font-weight: 600;
+}
+.mb-10{
+  margin-bottom: 10px;
+}
+
+
+.h-8p{
+  height: 8px;
+}
+
+.bg-e5e5e5{
+  background: #e5e5e5;
+}
+.b-radius-50{
+  border-radius: 50px;
+}
+
+
+
+
+.bg-c-e74c3c{
+  background-color: #e74c3c;
+}
+.transition-1-width{
+   transition: width 1s ease-in-out;
+}
+
+
+
+.h-200p{
+  height: 200px;
+}
+
+.bg-black{
+  background: black;
+}
+
+
+.mt-80{
+  margin-top: 80px;
+}
+.pl-50{
+  padding-left: 50px;
+}
+.fs-2em{
+  font-size: 2em;
+}
+
+
+
+.m-w-1260{
+  max-width: 1260px;
+}
+.p-50-30{
+  padding: 50px 30px;
+}
+.bg-f9f9f9{
+  background: #f9f9f9;
+}
+
+
+
+.fs-36{
+  font-size: 36px;
+}
+.mb-40{
+  margin-bottom: 40px;
+}
+.l-space-8{
+  letter-spacing: 8px;
+}
+
+
+
+.c-f55767{
+  color: #f55767;
+}
+
+
+.h-350p{
+  height: 350px;
+}
+
+
+.f-left{
+  float: left;
+}
+.calc-33-33{
+  width: calc(33.33% - 30px);
+}
+.h-270{
+  height: 270px;
+}
+.p-15{
+  padding: 15px;
+}
+
+.transition-05{
+  transition: 0.5s ease;
+}
+.transform-s-1-r-0{
+  transform: scale(1) rotate(0deg);
+}
+
+.fs-small{
+  font-size: small;
+}
+.l-space-1{
+  letter-spacing: 1px;
+}
+
+.wrapper:hover .text img {
+  transform: scale(1.3) rotate(10deg);
+}
+
+.m-w-1100{
+  max-width: 1100px;
+}
+
+.mt-40{
+  margin-top: 40px;
+}
+.f-45{
+  flex: 45%;
+}
+
+.line-h-1-6{
+  line-height: 1.6;
+}
+
+.p-0{
+  padding: 0;
+}
+.m-0{
+  margin: 0;
+}
+
+.mb-15{
+  margin-bottom: 15px;
+}
+.c-555{
+  color: #555;
+}
+
+.gap-15{
+  gap: 15px;
+}
+
+.p-12-15{
+  padding: 12px 15px;
+}
+
+.b-1-ccc{
+  border: 1px solid #ccc;
+}
+
+.ff-poppins{
+  font-family: "Poppins", sans-serif;
+}
+.c-333{
+  color: #333;
+}
+
+.min-h-140{
+  min-height: 140px;
+}
+
+.resize{
+    resize: vertical;
+}
+
+.b-1-e74c3c{
+   border: 1px solid #e74c3c;
+}
+.p-14-0{
+  padding: 14px 0;
+}
+.b-none{
+  border: none;
+}
+.cursor{
+  cursor: pointer;
+}
+.transition-0-3-bg-c{
+  transition: background-color 0.3s;
+}
+
+.border-2{
+  border: 2px solid;
+}
+.b-c-c0392b{
+  border-color: #c0392b;
+}
+.bg-c-white{
+  background-color: white;
+}
+
+.h-250{
+  height: 250px;
+}
+.bg-c-000{
+  background-color: #000;
+}
+.p-50-0{
+  padding: 50px 0;
+}
+.ff-arial{
+  font-family: "Arial", sans-serif;
+}
+
+.p-0-30{
+  padding: 0 30px;
+}
+
+.mt-70{
+  margin-top: 70px;
+}
+.fs-24{
+  font-size: 24px;
+}
+.l-space-10{
+  letter-spacing: 10px;
+}
+
+.transition-0-3-t{
+  transition: transform 0.3s ease;
+}
+
+ a:hover {
+  transform: scale(1.2);
+}
+
+.p-fix{
+  position: fixed;
+}
+.b-40{
+  bottom: 40px;
+}
+.r-20{
+  right: 20px;
+}
+.t-a-center{
+  text-align: center;
+}
+.line-h-50{
+  line-height: 50px;
+}
+
